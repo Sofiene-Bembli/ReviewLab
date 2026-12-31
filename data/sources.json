@@ -1,0 +1,21 @@
+{
+  "uci": {
+    "title": "Sentiment Labelled Sentences",
+    "creator": "Dimitrios Kotzias",
+    "year": 2015,
+    "url": "https://doi.org/10.24432/C57604",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "sst2": {
+    "title": "Stanford Sentiment Treebank, binary version",
+    "creators": "Socher et al.",
+    "year": 2013,
+    "url": "https://huggingface.co/datasets/stanfordnlp/sst2",
+    "paper": "https://aclanthology.org/D13-1170/",
+    "revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb"
+  },
+  "sample_reviews": {
+    "type": "fictional demonstration data"
+  }
+}

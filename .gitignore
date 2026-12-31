@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/reviews.db*
+data/raw/*.parquet
+data/prepared/
+*.tmp
+venv/
+.env
+.streamlit/secrets.toml

@@ -1,0 +1,26 @@
+{
+  "uci_cleaned_rows": 2979,
+  "train_rows": 58527,
+  "validation_rows": 872,
+  "test_rows": 596,
+  "validation_source": "SST-2 official validation split",
+  "test_source": "UCI fixed 20% split, seed 42, stratified by label",
+  "sst2_revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+  "sst2_checksums": {
+    "train-00000-of-00001.parquet": "c7921283b75a42e685f50edecb96798607ea0fcbfd0739ee8975f22c12d55f09",
+    "validation-00000-of-00001.parquet": "fb00fe008f6828f86ba2beda8415a4cf5da0c884f21c5f238c87131b5aa19529"
+  },
+  "selected_C": 10,
+  "validation_macro_f1": 0.8248588765090171,
+  "test_accuracy": 0.8708053691275168,
+  "test_macro_f1": 0.8707438733463457,
+  "correct_test_predictions": 519,
+  "baseline_accuracy": 0.5,
+  "vocabulary_size": 60000,
+  "python_version": "3.12.16",
+  "package_versions": {
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  }
+}
